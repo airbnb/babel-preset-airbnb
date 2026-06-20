@@ -6,7 +6,7 @@
   "author": "Josh Perez <josh.perez@airbnb.com>",
   "repository": {
     "type": "git",
-    "url": "git@github.com:airbnb/babel-preset-airbnb.git"
+    "url": "git+https://github.com/airbnb/babel-preset-airbnb.git"
   },
   "keywords": [
     "babel",
